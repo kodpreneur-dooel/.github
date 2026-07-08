@@ -61,5 +61,5 @@ We build with pragmatic, production-ready tools. This organization uses modern L
 
 Bring the operational problem. We will help define the system, scope, and next step.
 
-- Book a call: [codepreneur.mk/book-a-call](https://codepreneur.mk/book-a-call)
-- Email: [contact@codepreneur.mk](mailto:contact@codepreneur.mk)
+- Book a call: [codepreneurlabs.com/book-a-call](https://codepreneurlabs.com/book-a-call)
+- Email: [contact@codepreneurlabs.com](mailto:contact@codepreneurlabs.com)
